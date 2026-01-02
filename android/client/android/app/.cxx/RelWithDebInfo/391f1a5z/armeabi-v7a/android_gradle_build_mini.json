@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "D:\\APP\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "D:\\APP\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "D:\\Viky\\SEMESTER 7\\PTA\\Program\\flutter project\\people-counter\\client\\android\\app\\.cxx\\RelWithDebInfo\\391f1a5z\\armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "D:\\APP\\AndroidSDK\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "D:\\Viky\\SEMESTER 7\\PTA\\Program\\flutter project\\people-counter\\client\\android\\app\\.cxx\\RelWithDebInfo\\391f1a5z\\armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

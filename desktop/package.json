@@ -1,0 +1,50 @@
+{
+  "name": "visitor-counter",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder",
+    "build:win64": "electron-builder --win --x64",
+    "build:win32": "electron-builder --win --ia32"
+  },
+  "build": {
+    "appId": "com.visitorcounter.app",
+    "productName": "Visitor Counter",
+    "files": [
+      "main.js",
+      "preload.js",  
+      "assets/visitor_counter.ico",
+      "client/dist/**/*"
+    ],
+    "win": {
+      "icon": "assets/visitor_counter.ico",
+      "target": "portable",
+      "artifactName": "${productName}-setup-${version}.exe"
+    },
+    "extraResources": [
+      {
+        "from": "server/dist/server-win64.exe",
+        "to": "server-win64.exe"
+      },
+      {
+        "from": "server/dist/config.json",
+        "to": "config.json"
+      }
+    ],
+    "extraFiles": [
+      {
+        "from": "flask/dist/app",
+        "to": "flask",
+        "filter": ["**/*"]
+      }
+    ]
+  },
+  "keywords": ["CCTV", "Visitor Counter"],
+  "author": "Viky Hendriko",
+  "license": "ISC",
+  "description": "AI-powered visitor counting for smarter spaces.",
+  "devDependencies": {
+    "electron": "^35.1.3",
+    "electron-builder": "^26.0.12"
+  }
+}

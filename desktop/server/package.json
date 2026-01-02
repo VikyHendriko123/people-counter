@@ -1,0 +1,55 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "server.obf.js",
+  "scripts": {
+    "start": "node server.obf.js",
+    "server": "nodemon server.js"
+  },
+  "bin": "server.obf.js",
+  "pkg": {
+    "scripts": [
+      "./server.obf.js",
+      "./config/mongodb.js",
+      "./routes/authRoutes.js",
+      "./routes/userRoutes.js",
+      "./routes/visitorRoutes.js",
+      "./routes/flaskRoutes.js",
+      "./controllers/authController.js",
+      "./controllers/userController.js",
+      "./controllers/visitorController.js",
+      "./controllers/flaskController.js",
+      "./models/userModel.js",
+      "./models/visitorModel.js",
+      "./middleware/userAuth.js",
+      "./config/nodemailer.js",
+      "./config/emailTemplate.js",
+      "./config/load-config.obf.js",
+      "./config/config.enc.json"
+    ],
+    "assets": [
+      "node_modules/axios/**/*"
+    ]
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^0.21.4",
+    "bcryptjs": "^3.0.2",
+    "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "http": "^0.0.1-security",
+    "http-proxy-middleware": "^3.0.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.10.1",
+    "nodemailer": "^6.10.0",
+    "nodemon": "^3.1.9",
+    "ua-parser-js": "^2.0.2"
+  }
+}
